@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\bai1\\bai1.csproj",
+      "projectUniqueName": "D:\\CSharp\\Tuan05\\5c\\bai1\\bai1.csproj",
       "projectName": "Bai5c_bai1",
-      "projectPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\bai1\\bai1.csproj",
+      "projectPath": "D:\\CSharp\\Tuan05\\5c\\bai1\\bai1.csproj",
       "packagesPath": "C:\\Users\\baong\\.nuget\\packages\\",
-      "outputPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\bai1\\obj\\",
+      "outputPath": "D:\\CSharp\\Tuan05\\5c\\bai1\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\baong\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -1,0 +1,90 @@
+﻿KẾT QUẢ KIỂM THỬ SAU KHI TÁCH CODE RIÊNG TỪNG BÀI
+12 project biên dịch: 0 lỗi, 0 cảnh báo.
+Các kiểm tra dưới đây chạy với SQL Server thật.
+
+6a Mẫu Quản lý khoa
+PASS Giao diện nạp dữ liệu SQL Server
+PASS Thêm và đọc lại
+PASS Trùng khóa chính
+PASS Sửa và đọc lại
+PASS Xóa đúng bản ghi
+
+6a Tại lớp Quản lý môn học
+PASS Giao diện nạp dữ liệu SQL Server
+PASS Thêm và đọc lại
+PASS Trùng khóa chính
+PASS Sửa và đọc lại
+PASS Xóa đúng bản ghi
+
+6a Nâng cao Quản lý sinh viên
+PASS Giao diện nạp dữ liệu SQL Server
+PASS Thêm và đọc lại
+PASS Trùng khóa chính
+PASS Sửa và đọc lại
+PASS Xóa đúng bản ghi
+
+6a Nâng cao Quản lý điểm
+PASS Giao diện nạp dữ liệu SQL Server
+PASS Thêm và đọc lại
+PASS Trùng khóa chính
+PASS Sửa và đọc lại
+PASS Xóa đúng bản ghi
+
+6a Về nhà Quản lý lớp
+PASS Giao diện nạp dữ liệu SQL Server
+PASS Thêm và đọc lại
+PASS Trùng khóa chính
+PASS Sửa và đọc lại
+PASS Xóa đúng bản ghi
+
+6b Mẫu 1 Quản lý khoa
+PASS Giao diện nạp dữ liệu SQL Server
+PASS Thêm và đọc lại
+PASS Trùng khóa chính
+PASS Sửa và đọc lại
+PASS Xóa đúng bản ghi
+
+6b Mẫu 2 Quản lý lớp
+PASS Giao diện nạp dữ liệu SQL Server
+PASS Thêm và đọc lại
+PASS Trùng khóa chính
+PASS Sửa và đọc lại
+PASS Xóa đúng bản ghi
+
+6b Tại lớp 1 Quản lý sinh viên
+PASS Giao diện nạp dữ liệu SQL Server
+PASS Thêm và đọc lại
+PASS Trùng khóa chính
+PASS Sửa và đọc lại
+PASS Xóa đúng bản ghi
+
+6b Tại lớp 2 Quản lý điểm
+PASS Giao diện nạp dữ liệu SQL Server
+PASS Thêm và đọc lại
+PASS Trùng khóa chính
+PASS Sửa và đọc lại
+PASS Xóa đúng bản ghi
+
+6b Nâng cao 1 Danh sách lớp
+PASS Giao diện nạp dữ liệu SQL Server
+PASS ListView có dữ liệu
+
+6b Nâng cao 2 Lọc điểm
+PASS Giao diện nạp dữ liệu SQL Server
+PASS ListView có dữ liệu
+PASS Tổng tất cả bằng 40
+PASS Lọc CS hai dòng
+PASS Lọc CS tổng 17
+PASS Bỏ lọc trả đủ năm dòng
+
+6b Về nhà Quản lý cửa hàng
+PASS Giao diện nạp dữ liệu SQL Server
+PASS Ngày test trống
+PASS Tạo tồn một lần
+PASS Không bán bằng tồn
+PASS Bán giảm tồn
+PASS Không trùng chi tiết
+PASS Hủy hoàn tồn
+
+Tổng cộng: 60 kiểm tra PASS.
+Hai file database .bak được xác minh bằng RESTORE VERIFYONLY WITH CHECKSUM.

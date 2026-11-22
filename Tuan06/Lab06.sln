@@ -1,0 +1,57 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6a_mau", "6a\mau\Lab06_6a_mau.csproj", "{2A158473-8DE7-4D55-9FE7-FEB6B966A712}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6a_bai1", "6a\bai1\Lab06_6a_bai1.csproj", "{107A568A-7983-4DE7-BC95-03657F2B5982}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6a_nangcao_bai1", "6a\nangcao\bai1\Lab06_6a_nangcao_bai1.csproj", "{3313FC61-D98B-46D4-9E5A-9F99DA7F2600}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6a_nangcao_bai2", "6a\nangcao\bai2\Lab06_6a_nangcao_bai2.csproj", "{72CFDB45-17BF-46BC-9B68-C304FA0DEAE6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6a_btvn_bai1", "6a\btvn\bai1\Lab06_6a_btvn_bai1.csproj", "{60469DC8-0085-4382-BE15-5682A8596071}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6b_mau1", "6b\mau1\Lab06_6b_mau1.csproj", "{4A5D488E-9525-443F-BED7-C70CE9D242E4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6b_mau2", "6b\mau2\Lab06_6b_mau2.csproj", "{9E7B20FE-AF61-41B0-9333-956933097508}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6b_bai1", "6b\bai1\Lab06_6b_bai1.csproj", "{A7B4006B-B1E6-483D-B517-5F31EEC3FD35}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6b_bai2", "6b\bai2\Lab06_6b_bai2.csproj", "{C00DF8D7-833F-4DFB-BED5-36EE8C11C645}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6b_nangcao_bai1", "6b\nangcao\bai1\Lab06_6b_nangcao_bai1.csproj", "{CFACCE31-8C29-4014-8833-917AFCBAEA0E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6b_nangcao_bai2", "6b\nangcao\bai2\Lab06_6b_nangcao_bai2.csproj", "{68B589D4-E421-4409-98F2-4E529C03398C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab06_6b_btvn_bai1", "6b\btvn\bai1\Lab06_6b_btvn_bai1.csproj", "{59D3FD6A-90AA-4B7E-AB2C-6B0D10717C55}"
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Debug|Any CPU = Debug|Any CPU
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {2A158473-8DE7-4D55-9FE7-FEB6B966A712}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {2A158473-8DE7-4D55-9FE7-FEB6B966A712}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {107A568A-7983-4DE7-BC95-03657F2B5982}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {107A568A-7983-4DE7-BC95-03657F2B5982}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {3313FC61-D98B-46D4-9E5A-9F99DA7F2600}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {3313FC61-D98B-46D4-9E5A-9F99DA7F2600}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {72CFDB45-17BF-46BC-9B68-C304FA0DEAE6}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {72CFDB45-17BF-46BC-9B68-C304FA0DEAE6}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {60469DC8-0085-4382-BE15-5682A8596071}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {60469DC8-0085-4382-BE15-5682A8596071}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {4A5D488E-9525-443F-BED7-C70CE9D242E4}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {4A5D488E-9525-443F-BED7-C70CE9D242E4}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {9E7B20FE-AF61-41B0-9333-956933097508}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {9E7B20FE-AF61-41B0-9333-956933097508}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {A7B4006B-B1E6-483D-B517-5F31EEC3FD35}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {A7B4006B-B1E6-483D-B517-5F31EEC3FD35}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {C00DF8D7-833F-4DFB-BED5-36EE8C11C645}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {C00DF8D7-833F-4DFB-BED5-36EE8C11C645}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {CFACCE31-8C29-4014-8833-917AFCBAEA0E}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {CFACCE31-8C29-4014-8833-917AFCBAEA0E}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {68B589D4-E421-4409-98F2-4E529C03398C}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {68B589D4-E421-4409-98F2-4E529C03398C}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {59D3FD6A-90AA-4B7E-AB2C-6B0D10717C55}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {59D3FD6A-90AA-4B7E-AB2C-6B0D10717C55}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+ EndGlobalSection
+EndGlobal

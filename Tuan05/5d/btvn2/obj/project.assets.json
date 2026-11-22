@@ -206,11 +206,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5d\\btvn2\\btvn2.csproj",
+      "projectUniqueName": "D:\\CSharp\\Tuan05\\5d\\btvn2\\btvn2.csproj",
       "projectName": "btvn2",
-      "projectPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5d\\btvn2\\btvn2.csproj",
+      "projectPath": "D:\\CSharp\\Tuan05\\5d\\btvn2\\btvn2.csproj",
       "packagesPath": "C:\\Users\\baong\\.nuget\\packages\\",
-      "outputPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5d\\btvn2\\obj\\",
+      "outputPath": "D:\\CSharp\\Tuan05\\5d\\btvn2\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\baong\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -226,35 +226,35 @@
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
           "projectReferences": {
-            "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\bai1\\bai1.csproj": {
-              "projectPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\bai1\\bai1.csproj"
+            "D:\\CSharp\\Tuan05\\5c\\bai1\\bai1.csproj": {
+              "projectPath": "D:\\CSharp\\Tuan05\\5c\\bai1\\bai1.csproj"
             },
-            "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\bai2\\bai2.csproj": {
-              "projectPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\bai2\\bai2.csproj"
+            "D:\\CSharp\\Tuan05\\5c\\bai2\\bai2.csproj": {
+              "projectPath": "D:\\CSharp\\Tuan05\\5c\\bai2\\bai2.csproj"
             },
-            "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\btvn1\\btvn1.csproj": {
-              "projectPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\btvn1\\btvn1.csproj"
+            "D:\\CSharp\\Tuan05\\5c\\btvn1\\btvn1.csproj": {
+              "projectPath": "D:\\CSharp\\Tuan05\\5c\\btvn1\\btvn1.csproj"
             },
-            "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\btvn2\\btvn2.csproj": {
-              "projectPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\btvn2\\btvn2.csproj"
+            "D:\\CSharp\\Tuan05\\5c\\btvn2\\btvn2.csproj": {
+              "projectPath": "D:\\CSharp\\Tuan05\\5c\\btvn2\\btvn2.csproj"
             },
-            "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\btvn3\\btvn3.csproj": {
-              "projectPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\btvn3\\btvn3.csproj"
+            "D:\\CSharp\\Tuan05\\5c\\btvn3\\btvn3.csproj": {
+              "projectPath": "D:\\CSharp\\Tuan05\\5c\\btvn3\\btvn3.csproj"
             },
-            "d:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\nangcao\\nangcao.csproj": {
-              "projectPath": "d:\\2026\\HK1\\C-Sharp\\Tuan05\\5c\\nangcao\\nangcao.csproj"
+            "D:\\CSharp\\Tuan05\\5c\\nangcao\\nangcao.csproj": {
+              "projectPath": "D:\\CSharp\\Tuan05\\5c\\nangcao\\nangcao.csproj"
             },
-            "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5d\\bai1\\bai1.csproj": {
-              "projectPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5d\\bai1\\bai1.csproj"
+            "D:\\CSharp\\Tuan05\\5d\\bai1\\bai1.csproj": {
+              "projectPath": "D:\\CSharp\\Tuan05\\5d\\bai1\\bai1.csproj"
             },
-            "d:\\2026\\HK1\\C-Sharp\\Tuan05\\5d\\bai2\\bai2.csproj": {
-              "projectPath": "d:\\2026\\HK1\\C-Sharp\\Tuan05\\5d\\bai2\\bai2.csproj"
+            "D:\\CSharp\\Tuan05\\5d\\bai2\\bai2.csproj": {
+              "projectPath": "D:\\CSharp\\Tuan05\\5d\\bai2\\bai2.csproj"
             },
-            "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5d\\btvn1\\btvn1.csproj": {
-              "projectPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5d\\btvn1\\btvn1.csproj"
+            "D:\\CSharp\\Tuan05\\5d\\btvn1\\btvn1.csproj": {
+              "projectPath": "D:\\CSharp\\Tuan05\\5d\\btvn1\\btvn1.csproj"
             },
-            "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5d\\nangcao\\nangcao.csproj": {
-              "projectPath": "D:\\2026\\HK1\\C-Sharp\\Tuan05\\5d\\nangcao\\nangcao.csproj"
+            "D:\\CSharp\\Tuan05\\5d\\nangcao\\nangcao.csproj": {
+              "projectPath": "D:\\CSharp\\Tuan05\\5d\\nangcao\\nangcao.csproj"
             }
           }
         }

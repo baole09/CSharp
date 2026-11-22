@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("bai5")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bc19ce3fd9891289e27183ceca8252a4c7ba951e")]
 [assembly: System.Reflection.AssemblyProductAttribute("bai5")]
 [assembly: System.Reflection.AssemblyTitleAttribute("bai5")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

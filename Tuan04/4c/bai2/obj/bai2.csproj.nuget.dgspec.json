@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\2026\\HK1\\C-Sharp\\tuan4\\4c\\bai2\\bai2.csproj": {}
+    "D:\\CSharp\\Tuan04\\4c\\bai2\\bai2.csproj": {}
   },
   "projects": {
-    "D:\\2026\\HK1\\C-Sharp\\tuan4\\4c\\bai2\\bai2.csproj": {
+    "D:\\CSharp\\Tuan04\\4c\\bai2\\bai2.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\2026\\HK1\\C-Sharp\\tuan4\\4c\\bai2\\bai2.csproj",
+        "projectUniqueName": "D:\\CSharp\\Tuan04\\4c\\bai2\\bai2.csproj",
         "projectName": "bai2",
-        "projectPath": "D:\\2026\\HK1\\C-Sharp\\tuan4\\4c\\bai2\\bai2.csproj",
+        "projectPath": "D:\\CSharp\\Tuan04\\4c\\bai2\\bai2.csproj",
         "packagesPath": "C:\\Users\\baong\\.nuget\\packages\\",
-        "outputPath": "D:\\2026\\HK1\\C-Sharp\\tuan4\\4c\\bai2\\obj\\",
+        "outputPath": "D:\\CSharp\\Tuan04\\4c\\bai2\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\baong\\AppData\\Roaming\\NuGet\\NuGet.Config"

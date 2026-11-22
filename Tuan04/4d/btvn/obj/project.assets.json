@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\2026\\HK1\\C-Sharp\\tuan4\\4d\\btvn\\btvn.csproj",
+      "projectUniqueName": "D:\\CSharp\\Tuan04\\4d\\btvn\\btvn.csproj",
       "projectName": "btvn",
-      "projectPath": "D:\\2026\\HK1\\C-Sharp\\tuan4\\4d\\btvn\\btvn.csproj",
+      "projectPath": "D:\\CSharp\\Tuan04\\4d\\btvn\\btvn.csproj",
       "packagesPath": "C:\\Users\\baong\\.nuget\\packages\\",
-      "outputPath": "D:\\2026\\HK1\\C-Sharp\\tuan4\\4d\\btvn\\obj\\",
+      "outputPath": "D:\\CSharp\\Tuan04\\4d\\btvn\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\baong\\AppData\\Roaming\\NuGet\\NuGet.Config"
