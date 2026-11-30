@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540">
+  <rect width="1200" height="540" rx="24" fill="#f8fafc"/>
+  <text x="60" y="70" fill="#0f172a" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700">Learning Roadmap</text>
+  <text x="60" y="108" fill="#64748b" font-family="Segoe UI,Arial,sans-serif" font-size="18">Lộ trình phát triển ứng dụng C#/.NET</text>
+
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <path d="M95 270 H1105" fill="none" stroke="#cbd5e1" stroke-width="8" stroke-linecap="round"/>
+
+    <g>
+      <circle cx="105" cy="270" r="36" fill="#512bd4"/><text x="105" y="280" text-anchor="middle" fill="white" font-size="24" font-weight="700">2</text>
+      <text x="105" y="205" text-anchor="middle" fill="#334155" font-size="17" font-weight="700">C# cơ bản</text>
+      <text x="105" y="229" text-anchor="middle" fill="#64748b" font-size="14">OOP</text>
+    </g>
+    <g>
+      <circle cx="250" cy="270" r="36" fill="#512bd4"/><text x="250" y="280" text-anchor="middle" fill="white" font-size="24" font-weight="700">3</text>
+      <text x="250" y="205" text-anchor="middle" fill="#334155" font-size="17" font-weight="700">LINQ</text>
+      <text x="250" y="229" text-anchor="middle" fill="#64748b" font-size="14">Truy vấn dữ liệu</text>
+    </g>
+    <g>
+      <circle cx="395" cy="270" r="36" fill="#512bd4"/><text x="395" y="280" text-anchor="middle" fill="white" font-size="24" font-weight="700">4</text>
+      <text x="395" y="205" text-anchor="middle" fill="#334155" font-size="17" font-weight="700">Windows Forms</text>
+      <text x="395" y="229" text-anchor="middle" fill="#64748b" font-size="14">Desktop UI</text>
+    </g>
+    <g>
+      <circle cx="540" cy="270" r="36" fill="#512bd4"/><text x="540" y="280" text-anchor="middle" fill="white" font-size="24" font-weight="700">5</text>
+      <text x="540" y="205" text-anchor="middle" fill="#334155" font-size="17" font-weight="700">Ứng dụng WinForms</text>
+      <text x="540" y="229" text-anchor="middle" fill="#64748b" font-size="14">Giao diện nâng cao</text>
+    </g>
+    <g>
+      <circle cx="685" cy="270" r="36" fill="#2563eb"/><text x="685" y="280" text-anchor="middle" fill="white" font-size="24" font-weight="700">6</text>
+      <text x="685" y="205" text-anchor="middle" fill="#334155" font-size="17" font-weight="700">ADO.NET</text>
+      <text x="685" y="229" text-anchor="middle" fill="#64748b" font-size="14">SQL Server</text>
+    </g>
+    <g>
+      <circle cx="830" cy="270" r="36" fill="#2563eb"/><text x="830" y="280" text-anchor="middle" fill="white" font-size="24" font-weight="700">7</text>
+      <text x="830" y="205" text-anchor="middle" fill="#334155" font-size="17" font-weight="700">Data Access</text>
+      <text x="830" y="229" text-anchor="middle" fill="#64748b" font-size="14">DataSet + Reports</text>
+    </g>
+    <g>
+      <circle cx="975" cy="270" r="36" fill="#0891b2"/><text x="975" y="280" text-anchor="middle" fill="white" font-size="24" font-weight="700">8</text>
+      <text x="975" y="205" text-anchor="middle" fill="#334155" font-size="17" font-weight="700">ORM</text>
+      <text x="975" y="229" text-anchor="middle" fill="#64748b" font-size="14">LINQ to SQL / EF6</text>
+    </g>
+    <g>
+      <circle cx="1120" cy="270" r="36" fill="#0891b2"/><text x="1120" y="280" text-anchor="middle" fill="white" font-size="24" font-weight="700">9</text>
+      <text x="1120" y="205" text-anchor="middle" fill="#334155" font-size="17" font-weight="700">ASP.NET MVC</text>
+      <text x="1120" y="229" text-anchor="middle" fill="#64748b" font-size="14">Web Application</text>
+    </g>
+  </g>
+
+  <rect x="60" y="390" width="1080" height="92" rx="18" fill="#e2e8f0"/>
+  <text x="600" y="428" text-anchor="middle" fill="#334155" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">Nền tảng lập trình</text>
+  <text x="600" y="458" text-anchor="middle" fill="#64748b" font-family="Segoe UI,Arial,sans-serif" font-size="16">C# • .NET • OOP • LINQ • Windows Forms • ADO.NET • SQL Server • MVC</text>
+</svg>
