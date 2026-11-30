@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("btvn")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3223a1b8117b94a1475afc448ebe5f544fff01f0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+37b601c6feee2a57bf58c73732790eb40ef26001")]
 [assembly: System.Reflection.AssemblyProductAttribute("btvn")]
 [assembly: System.Reflection.AssemblyTitleAttribute("btvn")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

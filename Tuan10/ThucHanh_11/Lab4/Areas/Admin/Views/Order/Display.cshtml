@@ -1,0 +1,7 @@
+@model Order
+@{ ViewData["Title"]="Đơn hàng #"+Model.Id; }
+<main class="container"><div class="page-head"><h1>Đơn hàng #@Model.Id</h1><p>@(Model.User?.Email) · @Model.OrderDate.ToLocalTime().ToString("dd/MM/yyyy HH:mm")</p></div>
+<div class="panel form-panel"><p>Giao đến: @Model.ShippingAddress</p><p>Ghi chú: @Model.Notes</p><p>Trạng thái: <strong>@Model.Status</strong></p>
+@foreach(var line in Model.OrderDetails){<p>@line.ProductName · @line.Quantity × @line.Price.ToString("N0") ₫</p>}
+<strong class="price">Tổng: @Model.TotalPrice.ToString("N0") ₫</strong>
+<form asp-action="UpdateStatus" asp-route-id="@Model.Id" method="post" class="form-grid"><div class="field"><label for="status">Cập nhật trạng thái</label><select name="status" id="status"><option>Mới</option><option>Đang xử lý</option><option>Đã giao</option><option>Đã hủy</option></select></div><button class="button" type="submit">Lưu trạng thái</button></form></div></main>

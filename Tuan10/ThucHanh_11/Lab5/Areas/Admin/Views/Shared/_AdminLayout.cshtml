@@ -1,0 +1,13 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>@ViewData["Title"] | Quản trị LumiTech</title><link rel="stylesheet" href="~/css/style.css" asp-append-version="true" /></head><body>
+<div class="topline"><div class="container">Khu vực quản trị LumiTech</div></div>
+<header class="site-header"><div class="container header-inner"><a class="brand" asp-area="Admin" asp-controller="Admin" asp-action="Index"><span class="brand-mark">L</span> LumiTech Admin</a><nav class="nav"><a asp-area="" asp-controller="Product" asp-action="Index">Xem cửa hàng</a>
+<form asp-area="" asp-controller="Account" asp-action="Logout" method="post"><button type="submit" class="nav-button">Đăng xuất</button></form></nav></div></header>
+<nav class="admin-bar"><div class="container"><a asp-area="Admin" asp-controller="Admin" asp-action="Index">Tổng quan</a>
+<a asp-area="Admin" asp-controller="Product" asp-action="Index">Sản phẩm</a>
+<a asp-area="Admin" asp-controller="Category" asp-action="Index">Danh mục</a>
+<a asp-area="Admin" asp-controller="Order" asp-action="Index">Đơn hàng</a>
+<a asp-area="Admin" asp-controller="User" asp-action="Index">Người dùng</a></div></nav>
+@RenderBody()
+<footer class="site-footer"><div class="container">© 2026 LumiTech · Quản trị cửa hàng</div></footer>
+@await RenderSectionAsync("Scripts",required:false)</body></html>

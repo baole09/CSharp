@@ -1,0 +1,13 @@
+@model ShoppingCart
+@{ ViewData["Title"]="Giỏ hàng"; }
+<main class="container"><div class="page-head"><h1>Giỏ hàng của bạn</h1><p>@Model.Count sản phẩm đang chờ thanh toán.</p></div>
+@if(TempData["CartSuccess"] is string ok){<div class="notice" role="status">@ok</div>}
+@if(TempData["CartError"] is string error){<p class="field-error">@error</p>}
+@if(!Model.Items.Any()){<div class="panel form-panel"><h2>Giỏ hàng còn trống</h2><p>Hãy khám phá các sản phẩm và thêm món bạn thích.</p><a asp-controller="Product" asp-action="Index" class="button">Khám phá sản phẩm</a></div>}
+else { <div class="cart-layout"><div class="cart-items">
+@foreach(var item in Model.Items){<article class="cart-line panel"><img src="@(item.ImageUrl ?? "/images/placeholder.svg")" alt="@item.Name" /><div><h2>@item.Name</h2><p>@item.Price.ToString("N0") ₫ / sản phẩm</p>
+<form asp-action="UpdateQuantity" method="post" class="cart-controls"><input name="productId" type="hidden" value="@item.ProductId" /><label for="quantity-@item.ProductId">Số lượng</label><input id="quantity-@item.ProductId" name="quantity" type="number" min="0" max="100" value="@item.Quantity" /><button class="button button-outline" type="submit">Cập nhật</button></form>
+<form asp-action="RemoveFromCart" method="post"><input name="productId" type="hidden" value="@item.ProductId" /><button type="submit" class="text-button">Bỏ khỏi giỏ</button></form>
+</div><strong>@item.Total.ToString("N0") ₫</strong></article>}
+</div><aside class="panel cart-summary"><h2>Tóm tắt đơn hàng</h2><p>@Model.Count sản phẩm</p><strong class="price">@Model.Total.ToString("N0") ₫</strong><a class="button" asp-action="Checkout">Tiến hành đặt hàng</a><a asp-controller="Product" asp-action="Index" class="text-link">← Tiếp tục mua sắm</a></aside></div>}
+</main>

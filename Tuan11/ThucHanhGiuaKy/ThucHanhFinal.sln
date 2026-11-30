@@ -1,0 +1,60 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C1_NgonNgu", "C1\NgonNgu\C1_NgonNgu.csproj", "{B6AE055B-81D2-5320-9A85-836D827CF7C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C1_WinForms", "C1\WinForms\C1_WinForms.csproj", "{3413FF03-7F7D-527A-9E38-305D04D31ADA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C1_QuanLyNhanKhau", "C1\QuanLyNhanKhau\C1_QuanLyNhanKhau.csproj", "{5D085DCE-16B4-5896-8888-4EE3D3B584EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C1_HocSinhDB", "C1\HocSinhDB\C1_HocSinhDB.csproj", "{62170F8D-12E4-5422-8253-19EDEC14F5A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C1_QLSVAccess", "C1\QLSVAccess\C1_QLSVAccess.csproj", "{B03E8F0A-C24A-5246-811D-3CED46E21892}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C2_OnTap", "C2\OnTap\C2_OnTap.csproj", "{5D86419D-9759-57D7-A04F-8CCC6B6BCFE6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C2_HocSinhDB", "C2\HocSinhDB\C2_HocSinhDB.csproj", "{E6AC84ED-08D3-5F2C-B47B-59D403477D6F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C2_QuanLySinhVien", "C2\QuanLySinhVien\C2_QuanLySinhVien.csproj", "{CD33D0F1-79F2-5FA0-B53C-2379277FE7DF}"
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Debug|x64 = Debug|x64
+  Release|x64 = Release|x64
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {B6AE055B-81D2-5320-9A85-836D827CF7C5}.Debug|x64.ActiveCfg = Debug|x64
+  {B6AE055B-81D2-5320-9A85-836D827CF7C5}.Debug|x64.Build.0 = Debug|x64
+  {B6AE055B-81D2-5320-9A85-836D827CF7C5}.Release|x64.ActiveCfg = Release|x64
+  {B6AE055B-81D2-5320-9A85-836D827CF7C5}.Release|x64.Build.0 = Release|x64
+  {3413FF03-7F7D-527A-9E38-305D04D31ADA}.Debug|x64.ActiveCfg = Debug|x64
+  {3413FF03-7F7D-527A-9E38-305D04D31ADA}.Debug|x64.Build.0 = Debug|x64
+  {3413FF03-7F7D-527A-9E38-305D04D31ADA}.Release|x64.ActiveCfg = Release|x64
+  {3413FF03-7F7D-527A-9E38-305D04D31ADA}.Release|x64.Build.0 = Release|x64
+  {5D085DCE-16B4-5896-8888-4EE3D3B584EE}.Debug|x64.ActiveCfg = Debug|x64
+  {5D085DCE-16B4-5896-8888-4EE3D3B584EE}.Debug|x64.Build.0 = Debug|x64
+  {5D085DCE-16B4-5896-8888-4EE3D3B584EE}.Release|x64.ActiveCfg = Release|x64
+  {5D085DCE-16B4-5896-8888-4EE3D3B584EE}.Release|x64.Build.0 = Release|x64
+  {62170F8D-12E4-5422-8253-19EDEC14F5A9}.Debug|x64.ActiveCfg = Debug|x64
+  {62170F8D-12E4-5422-8253-19EDEC14F5A9}.Debug|x64.Build.0 = Debug|x64
+  {62170F8D-12E4-5422-8253-19EDEC14F5A9}.Release|x64.ActiveCfg = Release|x64
+  {62170F8D-12E4-5422-8253-19EDEC14F5A9}.Release|x64.Build.0 = Release|x64
+  {B03E8F0A-C24A-5246-811D-3CED46E21892}.Debug|x64.ActiveCfg = Debug|x64
+  {B03E8F0A-C24A-5246-811D-3CED46E21892}.Debug|x64.Build.0 = Debug|x64
+  {B03E8F0A-C24A-5246-811D-3CED46E21892}.Release|x64.ActiveCfg = Release|x64
+  {B03E8F0A-C24A-5246-811D-3CED46E21892}.Release|x64.Build.0 = Release|x64
+  {5D86419D-9759-57D7-A04F-8CCC6B6BCFE6}.Debug|x64.ActiveCfg = Debug|x64
+  {5D86419D-9759-57D7-A04F-8CCC6B6BCFE6}.Debug|x64.Build.0 = Debug|x64
+  {5D86419D-9759-57D7-A04F-8CCC6B6BCFE6}.Release|x64.ActiveCfg = Release|x64
+  {5D86419D-9759-57D7-A04F-8CCC6B6BCFE6}.Release|x64.Build.0 = Release|x64
+  {E6AC84ED-08D3-5F2C-B47B-59D403477D6F}.Debug|x64.ActiveCfg = Debug|x64
+  {E6AC84ED-08D3-5F2C-B47B-59D403477D6F}.Debug|x64.Build.0 = Debug|x64
+  {E6AC84ED-08D3-5F2C-B47B-59D403477D6F}.Release|x64.ActiveCfg = Release|x64
+  {E6AC84ED-08D3-5F2C-B47B-59D403477D6F}.Release|x64.Build.0 = Release|x64
+  {CD33D0F1-79F2-5FA0-B53C-2379277FE7DF}.Debug|x64.ActiveCfg = Debug|x64
+  {CD33D0F1-79F2-5FA0-B53C-2379277FE7DF}.Debug|x64.Build.0 = Debug|x64
+  {CD33D0F1-79F2-5FA0-B53C-2379277FE7DF}.Release|x64.ActiveCfg = Release|x64
+  {CD33D0F1-79F2-5FA0-B53C-2379277FE7DF}.Release|x64.Build.0 = Release|x64
+ EndGlobalSection
+EndGlobal

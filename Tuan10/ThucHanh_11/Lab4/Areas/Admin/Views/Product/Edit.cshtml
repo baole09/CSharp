@@ -1,0 +1,7 @@
+@model ProductFormViewModel
+@{ ViewData["Title"]="Sửa sản phẩm"; }
+<main class="container"><div class="page-head"><h1>Sửa sản phẩm #@Model.Id</h1></div><div class="panel form-panel"><form asp-action="Edit" asp-route-id="@Model.Id" method="post" enctype="multipart/form-data" class="form-grid">
+<input asp-for="Id" type="hidden" /><partial name="_ProductForm" model="Model" />
+@if(Model.CurrentImage is not null){<div><strong>Ảnh hiện tại</strong><div class="gallery"><img src="@Model.CurrentImage" alt="Ảnh đại diện hiện tại" /></div></div>}
+@if(Model.CurrentImages.Count>0){<div><strong>Ảnh bổ sung</strong><div class="gallery">@foreach(var src in Model.CurrentImages){<img src="@src" alt="Ảnh sản phẩm" />}</div></div>}
+<div class="detail-actions"><button class="button" type="submit">Lưu thay đổi</button><a asp-action="Index" class="button button-outline">Hủy</a></div></form></div></main>

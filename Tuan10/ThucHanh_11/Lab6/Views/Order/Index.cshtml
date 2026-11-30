@@ -1,0 +1,6 @@
+@model IEnumerable<Order>
+@{ ViewData["Title"]="Đơn của tôi"; }
+<main class="container"><div class="page-head"><h1>Đơn hàng của tôi</h1></div>
+<div class="table-wrap"><table class="admin-table"><thead><tr><th>Mã đơn</th><th>Ngày</th><th>Tổng tiền</th><th>Trạng thái</th><th></th></tr></thead><tbody>
+@foreach(var o in Model){<tr><td>#@o.Id</td><td>@o.OrderDate.ToLocalTime().ToString("dd/MM/yyyy HH:mm")</td><td>@o.TotalPrice.ToString("N0") ₫</td><td>@o.Status</td><td><a asp-action="Display" asp-route-id="@o.Id" class="text-link">Chi tiết</a></td></tr>}
+@if(!Model.Any()){<tr><td colspan="5">Bạn chưa có đơn hàng.</td></tr>}</tbody></table></div></main>

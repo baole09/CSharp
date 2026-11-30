@@ -1,0 +1,7 @@
+@{ ViewData["Title"]="Sản phẩm từ REST API"; }
+<section class="hero"><div class="container hero-inner"><div><span class="eyebrow">RESTful API</span><h1>Khám phá sản phẩm<br />qua API.</h1><p>Danh sách này được tải trực tiếp từ <code>/api/products</code> bằng JavaScript.</p><a class="button button-light" href="#san-pham">Xem sản phẩm →</a></div>
+<img class="hero-art" src="~/images/laptop.svg" alt="Laptop" /></div></section>
+<main class="container" id="san-pham"><div class="section-intro"><h2>Danh sách sản phẩm</h2><p>Thêm, xem, sửa, xóa thông qua các endpoint REST.</p></div>
+@if(User.IsInRole("Admin")){<p><a asp-action="Create" class="button">+ Tạo sản phẩm bằng API</a></p>}
+<p id="api-message" role="status">Đang tải danh sách…</p><div class="content-grid"><section id="api-list" class="product-grid" aria-label="Danh sách sản phẩm"></section><partial name="_SocialSidebar" /></div></main>
+@section Scripts { <script src="~/js/api-products.js" asp-append-version="true"></script><script>window.apiProducts.showList();</script> }

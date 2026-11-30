@@ -1,0 +1,8 @@
+@model ProductFormViewModel
+<div asp-validation-summary="ModelOnly" class="field-error" role="alert"></div>
+<div class="field"><label asp-for="Name">Tên sản phẩm</label><input asp-for="Name" maxlength="100" /><span asp-validation-for="Name" class="field-error"></span></div>
+<div class="field"><label asp-for="Price">Giá (VNĐ)</label><input asp-for="Price" type="number" min="0.01" step="0.01" /><span asp-validation-for="Price" class="field-error"></span></div>
+<div class="field"><label asp-for="Description">Mô tả</label><textarea asp-for="Description" maxlength="2000"></textarea><span asp-validation-for="Description" class="field-error"></span></div>
+<div class="field"><label asp-for="CategoryId">Danh mục</label><select asp-for="CategoryId" asp-items="ViewBag.Categories"><option value="0">-- Chọn danh mục --</option></select><span asp-validation-for="CategoryId" class="field-error"></span></div>
+<div class="field"><label asp-for="Image">Ảnh đại diện</label><input asp-for="Image" type="file" accept="image/jpeg,image/png,image/webp" /></div>
+<div class="field"><label asp-for="MoreImages">Ảnh bổ sung</label><input asp-for="MoreImages" type="file" accept="image/jpeg,image/png,image/webp" multiple /><span asp-validation-for="MoreImages" class="field-error"></span><small class="field-hint">Tối đa 6 ảnh phụ, 5 MB mỗi ảnh.</small></div>

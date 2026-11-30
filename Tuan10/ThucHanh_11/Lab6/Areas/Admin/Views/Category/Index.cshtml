@@ -1,0 +1,8 @@
+@model IEnumerable<Category>
+@{ ViewData["Title"]="Quản lý danh mục"; }
+<main class="container"><div class="page-head"><h1>Quản lý danh mục</h1><a class="button" asp-action="Add">+ Thêm danh mục</a></div>
+@if(TempData["Error"] is string error){<div class="field-error">@error</div>}
+<div class="table-wrap"><table class="admin-table"><thead><tr><th>ID</th><th>Tên</th><th>Thao tác</th></tr></thead><tbody>
+@foreach(var c in Model){<tr><td>@c.Id</td><td>@c.Name</td><td class="actions"><a asp-action="Edit" asp-route-id="@c.Id" class="text-link">Sửa</a>
+<form asp-action="Delete" asp-route-id="@c.Id" method="post" class="inline-form"><button type="submit" onclick="return confirm('Xóa danh mục này?')">Xóa</button></form></td></tr>}
+</tbody></table></div></main>

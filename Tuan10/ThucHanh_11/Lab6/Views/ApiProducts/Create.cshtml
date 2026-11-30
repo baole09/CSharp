@@ -1,0 +1,4 @@
+@{ ViewData["Title"]="Tạo sản phẩm qua API"; }
+<main class="container"><div class="page-head"><h1>Tạo sản phẩm qua API</h1><p>Gửi POST /api/products từ trang này.</p></div><div class="panel form-panel"><form id="api-form" class="form-grid">@Html.AntiForgeryToken()<partial name="_Form" /><p id="api-message" role="alert"></p>
+<div class="detail-actions"><button class="button" type="submit">Tạo sản phẩm</button><a asp-action="Index" class="button button-outline">Hủy</a></div></form></div></main>
+@section Scripts {<script src="~/js/api-products.js" asp-append-version="true"></script><script>window.apiProducts.bindForm('create');</script>}

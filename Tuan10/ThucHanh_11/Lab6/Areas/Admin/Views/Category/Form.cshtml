@@ -1,0 +1,7 @@
+@model Category
+@{ bool editing=Model.Id>0;ViewData["Title"]=editing ? "Sửa danh mục" : "Thêm danh mục"; }
+<main class="container"><div class="page-head"><h1>@ViewData["Title"]</h1></div><div class="panel form-panel">
+<form asp-action="@(editing ? "Edit" : "Add")" asp-route-id="@(editing ? Model.Id.ToString() : null)" method="post" class="form-grid">
+<input asp-for="Id" type="hidden" /><div asp-validation-summary="ModelOnly" class="field-error"></div>
+<div class="field"><label asp-for="Name">Tên danh mục</label><input asp-for="Name" maxlength="50" /><span asp-validation-for="Name" class="field-error"></span></div>
+<div class="detail-actions"><button class="button" type="submit">Lưu</button><a asp-action="Index" class="button button-outline">Hủy</a></div></form></div></main>

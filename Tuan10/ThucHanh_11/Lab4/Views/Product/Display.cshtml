@@ -1,0 +1,7 @@
+@model Product
+@{ ViewData["Title"]=Model.Name; }
+<main class="container"><div class="breadcrumbs"><a asp-action="Index">Sản phẩm</a> / @Model.Name</div>
+<div class="detail-grid"><div><img class="detail-picture" src="@(Model.ImageUrl ?? "/images/placeholder.svg")" alt="@Model.Name" />
+@if(Model.Images.Count>0){<div class="gallery">@foreach(var image in Model.Images){<img src="@image.Url" alt="Ảnh bổ sung của @Model.Name" />}</div>}</div>
+<div class="detail-info"><span class="tag">@(Model.Category?.Name)</span><h1>@Model.Name</h1><p>@Model.Description</p><strong class="price">@Model.Price.ToString("N0") ₫</strong>
+<div class="detail-actions"><a asp-action="Index" class="button button-outline">← Tiếp tục xem</a></div></div></div></main>

@@ -1,0 +1,5 @@
+@{ ViewData["Title"]="Xóa sản phẩm qua API"; }
+<main class="container" data-product-id="@ViewBag.Id" id="api-detail-page"><div class="page-head"><h1>Xóa sản phẩm qua API</h1><p>Gửi DELETE /api/products/@ViewBag.Id.</p></div>
+<div class="panel form-panel"><h2 id="detail-name">Đang tải sản phẩm…</h2><p id="api-message" role="alert"></p>
+<form id="api-delete-form">@Html.AntiForgeryToken()<div class="detail-actions"><button class="button button-danger" type="submit">Xác nhận xóa</button><a asp-action="Index" class="button button-outline">Hủy</a></div></form></div></main>
+@section Scripts {<script src="~/js/api-products.js" asp-append-version="true"></script><script>window.apiProducts.bindDelete();</script>}

@@ -1,0 +1,4 @@
+@model Product
+@{ ViewData["Title"]="Xóa sản phẩm"; }
+<main class="container"><div class="page-head"><h1>Xác nhận xóa</h1><p>Xóa sản phẩm @Model.Name?</p></div><div class="panel form-panel"><p>@Model.Description</p><strong class="price">@Model.Price.ToString("N0") ₫</strong>
+<form asp-action="Delete" asp-route-id="@Model.Id" method="post"><div class="detail-actions"><button class="button button-danger" type="submit">Xóa</button><a asp-action="Index" class="button button-outline">Hủy</a></div></form></div></main>

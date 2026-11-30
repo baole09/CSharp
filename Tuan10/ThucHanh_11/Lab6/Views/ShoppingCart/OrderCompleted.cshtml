@@ -1,0 +1,6 @@
+@model Order
+@{ ViewData["Title"]="Đặt hàng thành công"; }
+<main class="container"><div class="page-head"><h1>Đặt hàng thành công!</h1><p>Cảm ơn bạn đã mua sắm tại LumiTech.</p></div>
+<div class="panel form-panel"><h2>Mã đơn #@Model.Id</h2><p>Ngày đặt: @Model.OrderDate.ToLocalTime().ToString("dd/MM/yyyy HH:mm")</p><p>Giao đến: @Model.ShippingAddress</p>
+<strong class="price">@Model.TotalPrice.ToString("N0") ₫</strong><div class="detail-actions"><a asp-controller="Order" asp-action="Display" asp-route-id="@Model.Id" class="button">Xem đơn hàng</a>
+<a asp-controller="Product" asp-action="Index" class="button button-outline">Tiếp tục mua sắm</a></div></div></main>

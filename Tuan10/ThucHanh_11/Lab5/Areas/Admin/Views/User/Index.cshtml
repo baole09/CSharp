@@ -1,0 +1,6 @@
+@model IEnumerable<ApplicationUser>
+@{ ViewData["Title"]="Người dùng"; }
+<main class="container"><div class="page-head"><h1>Danh sách người dùng</h1><p>Thông tin đăng ký trong ASP.NET Core Identity.</p></div>
+<div class="table-wrap"><table class="admin-table"><thead><tr><th>Email</th><th>Họ tên</th><th>Tuổi</th><th>Địa chỉ</th></tr></thead><tbody>
+@foreach(var u in Model){<tr><td>@u.Email</td><td>@u.LastName @u.FirstName</td><td>@u.Age</td><td>@u.Address</td></tr>}
+</tbody></table></div></main>

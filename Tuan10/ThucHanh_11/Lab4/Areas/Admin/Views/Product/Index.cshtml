@@ -1,0 +1,9 @@
+@model IEnumerable<Product>
+@{ ViewData["Title"]="Quản lý sản phẩm"; }
+<main class="container"><div class="page-head"><h1>Quản lý sản phẩm</h1><p>Thêm, sửa, xóa sản phẩm trong cơ sở dữ liệu.</p><a class="button" asp-action="Add">+ Thêm sản phẩm</a></div>
+@if(TempData["Success"] is string notice){<div class="notice">@notice</div>}
+<div class="table-wrap"><table class="admin-table"><thead><tr><th>ID</th><th>Tên</th><th>Danh mục</th><th>Giá</th><th>Thao tác</th></tr></thead><tbody>
+@foreach(var p in Model){<tr><td>@p.Id</td><td>@p.Name</td><td>@(p.Category?.Name)</td><td>@p.Price.ToString("N0") ₫</td><td class="actions">
+<a class="text-link" asp-action="Edit" asp-route-id="@p.Id">Sửa</a><a class="text-link" asp-action="Delete" asp-route-id="@p.Id">Xóa</a></td></tr>}
+@if(!Model.Any()){<tr><td colspan="5">Chưa có sản phẩm.</td></tr>}
+</tbody></table></div></main>

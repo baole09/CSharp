@@ -1,0 +1,5 @@
+@{ ViewData["Title"]="Tổng quan"; }
+<main class="container"><div class="page-head"><h1>Quản trị cửa hàng</h1><p>Quản lý sản phẩm, danh mục, đơn hàng và theo dõi người dùng.</p></div>
+<div class="admin-cards"><a class="panel" asp-area="Admin" asp-controller="Product" asp-action="Index"><span class="tag">01</span><h2>Sản phẩm →</h2><p>Thêm, sửa, xóa và tải ảnh cho sản phẩm.</p></a>
+<a class="panel" asp-area="Admin" asp-controller="Category" asp-action="Index"><span class="tag">02</span><h2>Danh mục →</h2><p>Tạo và quản lý nhóm sản phẩm.</p></a>
+<a class="panel" asp-area="Admin" asp-controller="Order" asp-action="Index"><span class="tag">03</span><h2>Đơn hàng →</h2><p>Xem và cập nhật trạng thái đơn hàng.</p></a></div></main>

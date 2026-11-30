@@ -1,0 +1,7 @@
+@{ ViewData["Title"]="Chi tiết sản phẩm qua API"; }
+<main class="container" data-product-id="@ViewBag.Id" id="api-detail-page"><div class="breadcrumbs"><a asp-action="Index">Sản phẩm</a> / Chi tiết</div><p id="api-message" role="status">Đang tải sản phẩm…</p>
+<div id="api-detail" class="detail-grid" hidden><div><img id="detail-image" class="detail-picture" alt="Ảnh sản phẩm" /><div id="detail-gallery" class="gallery"></div></div>
+<div class="detail-info"><span id="detail-category" class="tag"></span><h1 id="detail-name"></h1><p id="detail-description"></p><strong id="detail-price" class="price"></strong>
+<div class="detail-actions"><a asp-action="Index" class="button button-outline">← Danh sách</a><a id="mvc-product-link" class="button" href="#">Thêm vào giỏ hàng</a>
+@if(User.IsInRole("Admin")){<a id="edit-link" class="button button-outline" href="#">Sửa qua API</a><a id="delete-link" class="button button-outline" href="#">Xóa qua API</a>}</div></div></div></main>
+@section Scripts {<script src="~/js/api-products.js" asp-append-version="true"></script><script>window.apiProducts.showDetail();</script>}

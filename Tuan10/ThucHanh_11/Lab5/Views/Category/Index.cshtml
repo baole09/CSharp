@@ -1,0 +1,4 @@
+@model IEnumerable<Category>
+@{ ViewData["Title"]="Danh mục"; }
+<main class="container"><div class="page-head"><h1>Danh mục sản phẩm</h1><p>Chọn danh mục để lọc danh sách.</p></div><div class="category-list">
+@foreach(var c in Model){<a asp-controller="Product" asp-action="Index" asp-route-categoryId="@c.Id" class="panel"><span class="tag">Danh mục @c.Id</span><h2>@c.Name →</h2></a>}</div></main>
